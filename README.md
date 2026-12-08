@@ -5,7 +5,7 @@
 
 <!-- ===================== TYPING SVG ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=E6EDF3&background=0D1117&center=true&vCenter=true&width=650&lines=Learning+every+day.;Building+real+projects.;Java+%7C+Spring+Boot+%7C+Angular+%7C+Postgres;Always+shipping+something+new." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=6B7280&center=true&vCenter=true&width=650&lines=Learning+every+day.;Building+real+projects.;Java+%7C+Spring+Boot+%7C+Angular+%7C+Postgres;Always+shipping+something+new." />
 </p>
 
 <!-- ===================== BADGES ===================== -->
