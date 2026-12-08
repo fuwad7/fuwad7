@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">Fuad's Tech Stack</title>
+  <desc id="desc">A neutral charcoal and silver two-column grid showing languages, backend, frontend, databases, cloud services, and tools.</desc>
+  <defs>
+    <style>
+      .card { fill: #111820; stroke: #303943; stroke-width: 1.5; }
+      .heading { fill: #E6EDF3; font: 600 23px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .index { fill: #8B949E; font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; letter-spacing: 1.8px; }
+      .pill { fill: #252D36; stroke: #3A424C; stroke-width: 1; }
+      .pilltext { fill: #D8DEE6; font: 500 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .accent { fill: #AAB3BE; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="500" rx="18" fill="#0D1117"/>
+
+  <!-- Languages -->
+  <g transform="translate(18 18)">
+    <rect class="card" width="570" height="142" rx="13"/>
+    <circle class="accent" cx="30" cy="34" r="5"/>
+    <text class="index" x="46" y="38">01 / CORE</text>
+    <text class="heading" x="28" y="75">Languages</text>
+    <g transform="translate(28 94)">
+      <rect class="pill" width="94" height="32" rx="7"/><text class="pilltext" x="47" y="21" text-anchor="middle">Java</text>
+      <rect class="pill" x="105" width="132" height="32" rx="7"/><text class="pilltext" x="171" y="21" text-anchor="middle">JavaScript</text>
+      <rect class="pill" x="250" width="76" height="32" rx="7"/><text class="pilltext" x="288" y="21" text-anchor="middle">PHP</text>
+      <rect class="pill" x="339" width="84" height="32" rx="7"/><text class="pilltext" x="381" y="21" text-anchor="middle">HTML5</text>
+    </g>
+  </g>
+
+  <!-- Backend -->
+  <g transform="translate(612 18)">
+    <rect class="card" width="570" height="142" rx="13"/>
+    <circle class="accent" cx="30" cy="34" r="5"/>
+    <text class="index" x="46" y="38">02 / SERVER SIDE</text>
+    <text class="heading" x="28" y="75">Backend</text>
+    <g transform="translate(28 94)">
+      <rect class="pill" width="145" height="32" rx="7"/><text class="pilltext" x="72.5" y="21" text-anchor="middle">Spring Boot</text>
+      <rect class="pill" x="156" width="122" height="32" rx="7"/><text class="pilltext" x="217" y="21" text-anchor="middle">Hibernate</text>
+      <rect class="pill" x="289" width="105" height="32" rx="7"/><text class="pilltext" x="341.5" y="21" text-anchor="middle">REST API</text>
+    </g>
+  </g>
+
+  <!-- Frontend -->
+  <g transform="translate(18 179)">
+    <rect class="card" width="570" height="142" rx="13"/>
+    <circle class="accent" cx="30" cy="34" r="5"/>
+    <text class="index" x="46" y="38">03 / USER INTERFACE</text>
+    <text class="heading" x="28" y="75">Frontend</text>
+    <g transform="translate(28 94)">
+      <rect class="pill" width="106" height="32" rx="7"/><text class="pilltext" x="53" y="21" text-anchor="middle">Angular</text>
+      <rect class="pill" x="117" width="88" height="32" rx="7"/><text class="pilltext" x="161" y="21" text-anchor="middle">React</text>
+      <rect class="pill" x="216" width="126" height="32" rx="7"/><text class="pilltext" x="279" y="21" text-anchor="middle">WordPress</text>
+    </g>
+  </g>
+
+  <!-- Database -->
+  <g transform="translate(612 179)">
+    <rect class="card" width="570" height="142" rx="13"/>
+    <circle class="accent" cx="30" cy="34" r="5"/>
+    <text class="index" x="46" y="38">04 / DATA</text>
+    <text class="heading" x="28" y="75">Database</text>
+    <g transform="translate(28 94)">
+      <rect class="pill" width="145" height="32" rx="7"/><text class="pilltext" x="72.5" y="21" text-anchor="middle">PostgreSQL</text>
+      <rect class="pill" x="156" width="104" height="32" rx="7"/><text class="pilltext" x="208" y="21" text-anchor="middle">MySQL</text>
+    </g>
+  </g>
+
+  <!-- Cloud -->
+  <g transform="translate(18 340)">
+    <rect class="card" width="570" height="142" rx="13"/>
+    <circle class="accent" cx="30" cy="34" r="5"/>
+    <text class="index" x="46" y="38">05 / CLOUD</text>
+    <text class="heading" x="28" y="75">Cloud &amp; Services</text>
+    <g transform="translate(28 94)">
+      <rect class="pill" width="76" height="32" rx="7"/><text class="pilltext" x="38" y="21" text-anchor="middle">AWS</text>
+      <rect class="pill" x="87" width="145" height="32" rx="7"/><text class="pilltext" x="159.5" y="21" text-anchor="middle">Google AdMob</text>
+    </g>
+  </g>
+
+  <!-- Tools -->
+  <g transform="translate(612 340)">
+    <rect class="card" width="570" height="142" rx="13"/>
+    <circle class="accent" cx="30" cy="34" r="5"/>
+    <text class="index" x="46" y="38">06 / WORKFLOW</text>
+    <text class="heading" x="28" y="75">Tools</text>
+    <g transform="translate(28 94)">
+      <rect class="pill" width="66" height="32" rx="7"/><text class="pilltext" x="33" y="21" text-anchor="middle">Git</text>
+      <rect class="pill" x="77" width="82" height="32" rx="7"/><text class="pilltext" x="118" y="21" text-anchor="middle">GitHub</text>
+      <rect class="pill" x="170" width="94" height="32" rx="7"/><text class="pilltext" x="217" y="21" text-anchor="middle">Postman</text>
+      <rect class="pill" x="275" width="94" height="32" rx="7"/><text class="pilltext" x="322" y="21" text-anchor="middle">VS Code</text>
+    </g>
+  </g>
+</svg>
