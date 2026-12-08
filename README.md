@@ -111,8 +111,9 @@ motto: "Build. Break. Learn. Repeat."
 ## 💭 Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quoteColor=F472B6&authorColor=60A5FA&backgroundColor=0D1117&symbolColor=A78BFA&border=true" />
+  <img src="./dev-quote.svg" width="100%" alt="Developer Quote"/>
 </p>
+
 ## 🤝 Connect With Me
 
 <p align="center">
