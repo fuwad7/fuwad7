@@ -1,4 +1,3 @@
-
 <!-- ===================== BANNER ===================== -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,50:6B7280,100:D1D5DB&height=220&section=header&text=Fuad%20👋&fontSize=70&fontAlignY=38&fontColor=ffffff&desc=Full-Stack%20Developer%20%7C%20Java%20•%20Spring%20Boot%20•%20Angular&descAlignY=60&descSize=18&animation=twinkling" />
@@ -6,7 +5,7 @@
 
 <!-- ===================== TYPING SVG ===================== -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Learning+every+day.+📚;Building+real+projects.+⚡;Java+%7C+Spring+Boot+%7C+Angular+%7C+Postgres;Always+shipping+something+new.+🚀" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=6B7280&center=true&vCenter=true&width=650&lines=Learning+every+day.+📚;Building+real+projects.+⚡;Java+%7C+Spring+Boot+%7C+Angular+%7C+Postgres;Always+shipping+something+new.+🚀" />
 </p>
 
 <!-- ===================== BADGES ===================== -->
