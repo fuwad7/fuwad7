@@ -5,9 +5,13 @@
 </p>
 
 <!-- ===================== TYPING SVG ===================== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Learning+every+day.+📚;Building+real+projects.+⚡;Java+%7C+Spring+Boot+%7C+Angular+%7C+Postgres;Always+shipping+something+new.+🚀" />
-</p>
+
+<img
+  align="right"
+  width="340"
+  src="https://laughingsquid.com/wp-content/uploads/2013/09/tumblr_mr2tleNhPZ1qhu3vxo2_500.gif"
+  alt="Developer Workspace"
+/>
 
 <!-- ===================== BADGES ===================== -->
 <p align="center">
