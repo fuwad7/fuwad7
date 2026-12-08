@@ -119,6 +119,37 @@ motto: "Build. Break. Learn. Repeat."
 
 ---
 
+
+<!-- ===================== BEYOND THE CODE ===================== -->
+## 🎯 Beyond the Code
+
+<table width="100%">
+<tr>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/SPORTS-374151?style=for-the-badge"/>
+<br/><br/>
+<strong>🏏 Cricket</strong>
+<br/>
+<sub>Passionate about cricket, badminton & football.</sub>
+</td>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/COMPETITIVE-374151?style=for-the-badge"/>
+<br/><br/>
+<strong>🎮 Gaming</strong>
+<br/>
+<sub>Competitive gaming, strategy & teamwork.</sub>
+</td>
+<td align="center" width="33%">
+<img src="https://img.shields.io/badge/CREATIVITY-374151?style=for-the-badge"/>
+<br/><br/>
+<strong>🎬 Anime</strong>
+<br/>
+<sub>Enjoying anime and exploring creative ideas.</sub>
+</td>
+</tr>
+</table>
+
+
 ## 📊 GitHub Stats
 
 <p align="center">
