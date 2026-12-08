@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="230" viewBox="0 0 1000 230" role="img" aria-labelledby="title desc">
+  <title id="title">Developer quote</title>
+  <desc id="desc">Great things take time. Keep building. Keep learning.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11151C"/>
+      <stop offset="1" stop-color="#171D27"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#A78BFA" stop-opacity=".75"/>
+      <stop offset=".48" stop-color="#60A5FA" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity=".65"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="228" rx="15" fill="url(#bg)" stroke="#343B46" stroke-width="2"/>
+  <path d="M16 1h968a15 15 0 0 1 15 15v27H1V16A15 15 0 0 1 16 1Z" fill="#1B222D"/>
+  <circle cx="25" cy="22" r="5" fill="#737D8C"/>
+  <circle cx="45" cy="22" r="5" fill="#8B93A0"/>
+  <circle cx="65" cy="22" r="5" fill="#A3AAB5"/>
+  <text x="500" y="27" text-anchor="middle" fill="#8792A2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" letter-spacing="2">A THOUGHT FOR DEVELOPERS</text>
+  <path d="M69 57v137" stroke="#303846" stroke-width="1.5"/>
+  <text x="39" y="112" fill="#697586" font-family="'SFMono-Regular', Consolas, monospace" font-size="15">01</text>
+  <text x="39" y="164" fill="#697586" font-family="'SFMono-Regular', Consolas, monospace" font-size="15">02</text>
+  <text x="94" y="116" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="34" font-weight="600" letter-spacing="-.8">
+    <tspan fill="#C084FC">“Great things</tspan><tspan fill="#FBBF24"> take time.</tspan>
+  </text>
+  <text x="94" y="168" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="34" font-weight="600" letter-spacing="-.8">
+    <tspan fill="#60A5FA">Keep building.</tspan><tspan fill="#34D399"> Keep learning.</tspan><tspan fill="#F472B6">”</tspan>
+  </text>
+  <rect x="1" y="225" width="998" height="4" rx="2" fill="url(#edge)" opacity=".8"/>
+</svg>
