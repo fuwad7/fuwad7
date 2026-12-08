@@ -132,11 +132,14 @@ motto: "Build. Break. Learn. Repeat."
   />
 </p>
 
-<img
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=fuwad7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&langs_count=10"
-  height="170"
-  alt="Most Used Languages"
-/>
+
+<p align="center">
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=fuwad7&layout=compact&card_width=495&langs_count=10&theme=dark&bg_color=0D1117&title_color=CBD5E1&text_color=9CA3AF&border_color=374151&hide_border=false"
+    width="495"
+    alt="Most Used Languages"
+  />
+</p>
 
   <img
     src="https://github-readme-activity-graph.vercel.app/graph?username=fuwad7&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=818CF8&point=FACC15&area=true&area_color=38BDF8"
