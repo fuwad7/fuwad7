@@ -141,14 +141,14 @@ motto: "Build. Break. Learn. Repeat."
   />
 </p>
 
+  
+<p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=fuwad7&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=818CF8&point=FACC15&area=true&area_color=38BDF8"
-    height="170"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=fuwad7&bg_color=0D1117&color=9CA3AF&title_color=CBD5E1&line=6B7280&point=D1D5DB&area=true&area_color=374151&border_color=374151&custom_title=GitHub%20Activity%20Graph&days=31&height=300"
+    width="100%"
     alt="GitHub Activity Graph"
   />
 </p>
-
----
 
 <!-- ===================== DEV QUOTE ===================== -->
 ## 💭 Dev Quote
