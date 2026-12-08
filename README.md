@@ -110,13 +110,6 @@ motto: "Build. Break. Learn. Repeat."
 <!-- ===================== GITHUB STATS ===================== -->
 <h3>📊 GitHub Stats</h3>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=fuwad7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8"
-    height="170"
-    alt="GitHub Stats"
-  />
-
   <img
     src="https://streak-stats.demolab.com?user=fuwad7&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=FACC15&currStreakLabel=38BDF8"
     height="170"
@@ -129,14 +122,6 @@ motto: "Build. Break. Learn. Repeat."
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=fuwad7&layout=compact&card_width=495&langs_count=10&theme=dark&bg_color=0D1117&title_color=CBD5E1&text_color=9CA3AF&border_color=374151&hide_border=false"
     width="495"
     alt="Most Used Languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=fuwad7&bg_color=0D1117&color=9CA3AF&title_color=CBD5E1&line=6B7280&point=D1D5DB&area=true&area_color=374151&border_color=374151&custom_title=GitHub%20Activity%20Graph&days=31&height=300"
-    width="100%"
-    alt="GitHub Activity Graph"
   />
 </p>
 
