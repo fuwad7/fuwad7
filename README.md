@@ -1,79 +1,60 @@
 
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E293B,100:0F172A&height=220&section=header&text=Fuad&fontSize=70&fontAlignY=38&fontColor=FFFFFF&desc=Full-Stack%20Developer%20%7C%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Angular&descAlignY=60&descSize=18&animation=fadeIn"
-    width="100%"
-    alt="Fuad's GitHub banner"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,50:6B7280,100:D1D5DB&height=220&section=header&text=Fuad%20👋&fontSize=70&fontAlignY=38&fontColor=ffffff&desc=Full-Stack%20Developer%20%7C%20Java%20•%20Spring%20Boot%20•%20Angular&descAlignY=60&descSize=18&animation=twinkling" />
 </p>
 
 <!-- ===================== TYPING SVG ===================== -->
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=800&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+real-world+applications.;Java+%7C+Spring+Boot+%7C+Angular;Learning+every+day.;Build.+Break.+Learn.+Repeat."
-    alt="Typing animation"
-  />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=36BCF7&center=true&vCenter=true&width=650&lines=Learning+every+day.+📚;Building+real+projects.+⚡;Java+%7C+Spring+Boot+%7C+Angular+%7C+Postgres;Always+shipping+something+new.+🚀" />
 </p>
 
 <!-- ===================== BADGES ===================== -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fuwad7&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/fuwad7?label=Followers&style=for-the-badge&color=6366F1&logo=github" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/fuwad7?label=Stars&style=for-the-badge&color=EAB308&logo=github" alt="Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=fuwad7&label=Profile%20Views&color=36BCF7&style=for-the-badge" />
+  <img src="https://img.shields.io/github/followers/fuwad7?label=Followers&style=for-the-badge&color=6DB33F&logo=github" />
+  <img src="https://img.shields.io/github/stars/fuwad7?label=Stars&style=for-the-badge&color=f7df1e&logo=github" />
 </p>
 
 ---
 
-<!-- ===================== ABOUT ME ===================== -->
 ## 🧑‍💻 About Me
 
-<img
-  align="right"
-  width="340"
-  src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85&sat=-35&exp=-15"
-  alt="Dark themed developer workstation"
-/>
+<img align="right" width="340" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif" />
 
 ```yaml
 name: Md. Fuad Hasan
-
 role: Full-Stack Developer
-
 currently_learning:
   - Java & Spring Boot
   - Angular + React
   - PostgreSQL
-
 focus:
   - Clean APIs
-  - Scalable Backends
+  - Scalable backends
   - Smooth UIs
-
 motto: "Build. Break. Learn. Repeat."
 ```
 
 - 🔭 Currently building with **Java · Spring Boot · PostgreSQL · Angular**
-- 🌱 Improving my backend and frontend development skills.
-- 💼 **Portfolio** → [fuwad.pages.dev](https://fuwad.pages.dev)
-- 📄 **Resume** → Available upon request
-- 📫 **Reach me** → fuwad.dev@gmail.com
+- 🌱 Leveling up my backend + frontend game, daily
+- 💼 **Portfolio** → [`fuwad.pages.dev`](https://fuwad.pages.dev) 🚀
+- 📄 **Resume** → [`View Here`](https://googledriveresumelink.com)
+- 📫 Reach me → **fuwad.dev@gmail.com**
 
 <br clear="right"/>
 
 ---
-
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
 
 <p align="center">
   <img
-    src="https://skillicons.dev/icons?i=java,spring,postgres,angular,react,js,ts,html,css,git,github,docker&theme=dark&perline=6"
-    alt="Technology Stack"
+    src="./tech-stack.svg"
+    alt="Tech Stack"
+    width="100%"
   />
 </p>
-
----
 
 <!-- ===================== BEYOND THE CODE ===================== -->
 <h2 align="center">🎯 Beyond the Code</h2>
@@ -82,7 +63,7 @@ motto: "Build. Break. Learn. Repeat."
 <tr>
 <td width="33%" align="center" valign="top">
 
-<img src="https://img.shields.io/badge/01%20%2F%20SPORTS-1E293B?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/01%20%2F%20SPORTS-30363D?style=flat-square"/>
 
 <h3>🏏 Cricket</h3>
 
@@ -92,7 +73,7 @@ motto: "Build. Break. Learn. Repeat."
 
 <td width="33%" align="center" valign="top">
 
-<img src="https://img.shields.io/badge/02%20%2F%20GAMING-1E293B?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/02%20%2F%20GAMING-30363D?style=flat-square"/>
 
 <h3>🎮 Gaming</h3>
 
@@ -102,7 +83,7 @@ motto: "Build. Break. Learn. Repeat."
 
 <td width="33%" align="center" valign="top">
 
-<img src="https://img.shields.io/badge/03%20%2F%20ENTERTAINMENT-1E293B?style=flat-square&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/03%20%2F%20ENTERTAINMENT-30363D?style=flat-square"/>
 
 <h3>🎬 Anime</h3>
 
@@ -112,74 +93,38 @@ motto: "Build. Break. Learn. Repeat."
 </tr>
 </table>
 
----
 
-<!-- ===================== GITHUB STATS ===================== -->
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=fuwad7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8"
-    height="170"
-    alt="GitHub Stats"
-  />
-
-  <img
-    src="https://streak-stats.demolab.com?user=fuwad7&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=FACC15&currStreakLabel=38BDF8"
-    height="170"
-    alt="GitHub Streak"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=fuwad7&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=6DB33F" height="170"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fuwad7&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=F7DF1E&currStreakLabel=36BCF7" height="170"/>
 </p>
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=fuwad7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&langs_count=10"
-    height="170"
-    alt="Most Used Languages"
-  />
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=fuwad7&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38BDF8&line=818CF8&point=FACC15&area=true&area_color=38BDF8"
-    height="170"
-    alt="GitHub Activity Graph"
-  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fuwad7&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&langs_count=10" height="170"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fuwad7&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=36BCF7&line=6DB33F&point=F7DF1E&area=true&area_color=36BCF7" height="170"/>
 </p>
 
----
 
 <!-- ===================== DEV QUOTE ===================== -->
 ## 💭 Dev Quote
 
 <p align="center">
-  <i>"Build. Break. Learn. Repeat."</i>
+  <img src="./dev-quote.svg" width="100%" alt="Developer Quote"/>
 </p>
 
----
-
-<!-- ===================== CONNECT ===================== -->
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="mailto:fuwad.dev@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-
-  <a href="https://linkedin.com/in/fuwad7">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
-  <a href="https://github.com/fuwad7">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
+  <a href="mailto:fuwad.dev@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/fuwad7"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://github.com/fuwad7"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
+  <a href="https://wa.me/"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/></a>
 </p>
 
 ---
-
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0B1120&height=120&section=footer"
-    width="100%"
-    alt="Footer banner"
-  />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:374151,100:6B7280&height=120&section=footer" width="100%"/>
 </p>
