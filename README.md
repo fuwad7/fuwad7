@@ -45,48 +45,56 @@ motto: "Build. Break. Learn. Repeat."
 <br clear="right"/>
 
 ---
+
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-<table>
+<table width="100%">
 <tr>
-<td align="center" width="50%">
+<td width="50%" align="center" valign="top">
 
-<strong>💻 Languages</strong>
-<br/><br/>
+<h3>💻 Languages</h3>
+
 <img src="https://img.shields.io/badge/Java-2D333B?style=for-the-badge&logo=openjdk&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-2D333B?style=for-the-badge&logo=javascript&logoColor=white"/>
+
+<br/>
+
 <img src="https://img.shields.io/badge/PHP-2D333B?style=for-the-badge&logo=php&logoColor=white"/>
 <img src="https://img.shields.io/badge/HTML5-2D333B?style=for-the-badge&logo=html5&logoColor=white"/>
 
 </td>
-<td align="center" width="50%">
+<td width="50%" align="center" valign="top">
 
-<strong>⚙️ Backend</strong>
-<br/><br/>
+<h3>⚙️ Backend</h3>
+
 <img src="https://img.shields.io/badge/Spring_Boot-2D333B?style=for-the-badge&logo=springboot&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hibernate-2D333B?style=for-the-badge&logo=hibernate&logoColor=white"/>
+
+<br/>
+
 <img src="https://img.shields.io/badge/REST_API-2D333B?style=for-the-badge&logoColor=white"/>
 
 </td>
 </tr>
 
 <tr>
-<td align="center" width="50%">
+<td width="50%" align="center" valign="top">
 
-<strong>🎨 Frontend</strong>
-<br/><br/>
+<h3>🎨 Frontend</h3>
+
 <img src="https://img.shields.io/badge/Angular-2D333B?style=for-the-badge&logo=angular&logoColor=white"/>
 <img src="https://img.shields.io/badge/React-2D333B?style=for-the-badge&logo=react&logoColor=white"/>
+
+<br/>
+
 <img src="https://img.shields.io/badge/WordPress-2D333B?style=for-the-badge&logo=wordpress&logoColor=white"/>
 
 </td>
-<td align="center" width="50%">
+<td width="50%" align="center" valign="top">
 
-<strong>🗄️ Database</strong>
-<br/><br/>
+<h3>🗄️ Database</h3>
+
 <img src="https://img.shields.io/badge/PostgreSQL-2D333B?style=for-the-badge&logo=postgresql&logoColor=white"/>
 <img src="https://img.shields.io/badge/MySQL-2D333B?style=for-the-badge&logo=mysql&logoColor=white"/>
 
@@ -94,31 +102,29 @@ motto: "Build. Break. Learn. Repeat."
 </tr>
 
 <tr>
-<td align="center" width="50%">
+<td width="50%" align="center" valign="top">
 
-<strong>☁️ Cloud & Services</strong>
-<br/><br/>
+<h3>☁️ Cloud & Services</h3>
+
 <img src="https://img.shields.io/badge/AWS-2D333B?style=for-the-badge&logo=amazonaws&logoColor=white"/>
 <img src="https://img.shields.io/badge/Google_AdMob-2D333B?style=for-the-badge&logo=googleadmob&logoColor=white"/>
 
 </td>
-<td align="center" width="50%">
+<td width="50%" align="center" valign="top">
 
-<strong>🧰 Tools</strong>
-<br/><br/>
+<h3>🧰 Tools</h3>
+
 <img src="https://img.shields.io/badge/Git-2D333B?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-2D333B?style=for-the-badge&logo=github&logoColor=white"/>
+
+<br/>
+
 <img src="https://img.shields.io/badge/Postman-2D333B?style=for-the-badge&logo=postman&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS_Code-2D333B?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
 
 </td>
 </tr>
 </table>
-
-</div>
-
----
-
 
 <!-- ===================== BEYOND THE CODE ===================== -->
 ## 🎯 Beyond the Code
