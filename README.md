@@ -55,31 +55,40 @@ motto: "Build. Break. Learn. Repeat."
     width="100%"
   />
 </p>
+
 <!-- ===================== BEYOND THE CODE ===================== -->
-## 🎯 Beyond the Code
+<h2 align="center">🎯 Beyond the Code</h2>
 
 <table width="100%">
 <tr>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/SPORTS-374151?style=for-the-badge"/>
-<br/><br/>
-<strong>🏏 Cricket</strong>
-<br/>
-<sub>Passionate about cricket, badminton & football.</sub>
+<td width="33%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/01%20%2F%20SPORTS-30363D?style=flat-square"/>
+
+<h3>🏏 Cricket</h3>
+
+<p>Cricket · Badminton · Football</p>
+
 </td>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/COMPETITIVE-374151?style=for-the-badge"/>
-<br/><br/>
-<strong>🎮 Gaming</strong>
-<br/>
-<sub>Competitive gaming, strategy & teamwork.</sub>
+
+<td width="33%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/02%20%2F%20GAMING-30363D?style=flat-square"/>
+
+<h3>🎮 Gaming</h3>
+
+<p>Strategy · Competition · Teamwork</p>
+
 </td>
-<td align="center" width="33%">
-<img src="https://img.shields.io/badge/CREATIVITY-374151?style=for-the-badge"/>
-<br/><br/>
-<strong>🎬 Anime</strong>
-<br/>
-<sub>Enjoying anime and exploring creative ideas.</sub>
+
+<td width="33%" align="center" valign="top">
+
+<img src="https://img.shields.io/badge/03%20%2F%20ENTERTAINMENT-30363D?style=flat-square"/>
+
+<h3>🎬 Anime</h3>
+
+<p>Anime · Stories · Creativity</p>
+
 </td>
 </tr>
 </table>
