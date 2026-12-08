@@ -45,52 +45,75 @@ motto: "Build. Break. Learn. Repeat."
 <br clear="right"/>
 
 ---
-
+<!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### 💻 Languages
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-</p>
+<table>
+<tr>
+<td align="center" width="50%">
 
-### ⚙️ Backend
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
+<strong>💻 Languages</strong>
+<br/><br/>
+<img src="https://img.shields.io/badge/Java-2D333B?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-2D333B?style=for-the-badge&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-2D333B?style=for-the-badge&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-2D333B?style=for-the-badge&logo=html5&logoColor=white"/>
 
-### 🎨 Frontend
-<p>
-  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white"/>
-</p>
+</td>
+<td align="center" width="50%">
 
-### 🗄️ Database
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+<strong>⚙️ Backend</strong>
+<br/><br/>
+<img src="https://img.shields.io/badge/Spring_Boot-2D333B?style=for-the-badge&logo=springboot&logoColor=white"/>
+<img src="https://img.shields.io/badge/Hibernate-2D333B?style=for-the-badge&logo=hibernate&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST_API-2D333B?style=for-the-badge&logoColor=white"/>
 
-### ☁️ Cloud & Services
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google_AdMob-EA4335?style=for-the-badge&logo=googleadmob&logoColor=white"/>
-</p>
+</td>
+</tr>
 
-### 🧰 Tools
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-</p>
+<tr>
+<td align="center" width="50%">
+
+<strong>🎨 Frontend</strong>
+<br/><br/>
+<img src="https://img.shields.io/badge/Angular-2D333B?style=for-the-badge&logo=angular&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-2D333B?style=for-the-badge&logo=react&logoColor=white"/>
+<img src="https://img.shields.io/badge/WordPress-2D333B?style=for-the-badge&logo=wordpress&logoColor=white"/>
+
+</td>
+<td align="center" width="50%">
+
+<strong>🗄️ Database</strong>
+<br/><br/>
+<img src="https://img.shields.io/badge/PostgreSQL-2D333B?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-2D333B?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+</td>
+</tr>
+
+<tr>
+<td align="center" width="50%">
+
+<strong>☁️ Cloud & Services</strong>
+<br/><br/>
+<img src="https://img.shields.io/badge/AWS-2D333B?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google_AdMob-2D333B?style=for-the-badge&logo=googleadmob&logoColor=white"/>
+
+</td>
+<td align="center" width="50%">
+
+<strong>🧰 Tools</strong>
+<br/><br/>
+<img src="https://img.shields.io/badge/Git-2D333B?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-2D333B?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Postman-2D333B?style=for-the-badge&logo=postman&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-2D333B?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+
+</td>
+</tr>
+</table>
 
 </div>
 
@@ -108,23 +131,6 @@ motto: "Build. Break. Learn. Repeat."
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=fuwad7&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=36BCF7&line=6DB33F&point=F7DF1E&area=true&area_color=36BCF7" height="170"/>
 </p>
 
----
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=fuwad7&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
-</p>
-
----
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/fuwad7/fuwad7/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
----
 
 ## 💭 Dev Quote
 
