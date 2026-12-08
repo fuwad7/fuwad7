@@ -24,7 +24,7 @@
 </p>
 
 <!-- ===================== ABOUT ME ===================== -->
-## 🧑‍💻 About Me
+<h3>🧑‍💻 About Me</h3>
 
 <img
   align="right"
@@ -60,7 +60,7 @@ motto: "Build. Break. Learn. Repeat."
 <br clear="right"/>
 
 <!-- ===================== TECH STACK ===================== -->
-## 🛠️ Tech Stack
+<h3>🛠️ Tech Stack</h3>
 
 <p align="center">
   <img
@@ -71,7 +71,7 @@ motto: "Build. Break. Learn. Repeat."
 </p>
 
 <!-- ===================== BEYOND THE CODE ===================== -->
-<h2 align="center">🎯 Beyond the Code</h2>
+<h3 align="center">🎯 Beyond the Code</h3>
 
 <table width="100%">
 <tr>
@@ -108,7 +108,7 @@ motto: "Build. Break. Learn. Repeat."
 </table>
 
 <!-- ===================== GITHUB STATS ===================== -->
-## 📊 GitHub Stats
+<h3>📊 GitHub Stats</h3>
 
 <p align="center">
   <img
@@ -124,7 +124,6 @@ motto: "Build. Break. Learn. Repeat."
   />
 </p>
 
-
 <p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api/top-langs/?username=fuwad7&layout=compact&card_width=495&langs_count=10&theme=dark&bg_color=0D1117&title_color=CBD5E1&text_color=9CA3AF&border_color=374151&hide_border=false"
@@ -133,7 +132,6 @@ motto: "Build. Break. Learn. Repeat."
   />
 </p>
 
-  
 <p align="center">
   <img
     src="https://github-readme-activity-graph.vercel.app/graph?username=fuwad7&bg_color=0D1117&color=9CA3AF&title_color=CBD5E1&line=6B7280&point=D1D5DB&area=true&area_color=374151&border_color=374151&custom_title=GitHub%20Activity%20Graph&days=31&height=300"
@@ -143,14 +141,14 @@ motto: "Build. Break. Learn. Repeat."
 </p>
 
 <!-- ===================== DEV QUOTE ===================== -->
-## 💭 Dev Quote
+<h3>💭 Dev Quote</h3>
 
 <p align="center">
   <i>"Build. Break. Learn. Repeat."</i>
 </p>
 
 <!-- ===================== CONNECT ===================== -->
-## 🤝 Connect With Me
+<h3>🤝 Connect With Me</h3>
 
 <p align="center">
   <a href="mailto:fuwad.dev@gmail.com">
