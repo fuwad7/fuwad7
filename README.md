@@ -1,7 +1,11 @@
 
 <!-- ===================== BANNER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F2937,50:6B7280,100:D1D5DB&height=220&section=header&text=Fuad%20👋&fontSize=70&fontAlignY=38&fontColor=ffffff&desc=Full-Stack%20Developer%20%7C%20Java%20•%20Spring%20Boot%20•%20Angular&descAlignY=60&descSize=18&animation=twinkling" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E293B,100:0F172A&height=220&section=header&text=Fuad&fontSize=70&fontAlignY=38&fontColor=FFFFFF&desc=Full-Stack%20Developer%20%7C%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20Angular&descAlignY=60&descSize=18&animation=fadeIn"
+    width="100%"
+    alt="Fuad's GitHub banner"
+  />
 </p>
 
 <!-- ===================== TYPING SVG ===================== -->
