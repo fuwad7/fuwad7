@@ -125,10 +125,7 @@ motto: "Build. Break. Learn. Repeat."
 </p>
 
 ---
-
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer&text=Thanks%20for%20visiting!%20⭐&fontSize=22&fontColor=ffffff&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:374151,100:6B7280&height=120&section=footer&text=Thanks%20for%20visiting!%20⭐&fontSize=22&fontColor=ffffff&animation=twinkling" />
 </p>
-```
-
