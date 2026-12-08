@@ -23,8 +23,6 @@
   <img src="https://img.shields.io/github/stars/fuwad7?label=Stars&style=for-the-badge&color=EAB308&logo=github" alt="Stars"/>
 </p>
 
----
-
 <!-- ===================== ABOUT ME ===================== -->
 ## 🧑‍💻 About Me
 
@@ -61,8 +59,6 @@ motto: "Build. Break. Learn. Repeat."
 
 <br clear="right"/>
 
----
-
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Tech Stack
 
@@ -73,8 +69,6 @@ motto: "Build. Break. Learn. Repeat."
     width="100%"
   />
 </p>
-
----
 
 <!-- ===================== BEYOND THE CODE ===================== -->
 <h2 align="center">🎯 Beyond the Code</h2>
@@ -112,8 +106,6 @@ motto: "Build. Break. Learn. Repeat."
 </td>
 </tr>
 </table>
-
----
 
 <!-- ===================== GITHUB STATS ===================== -->
 ## 📊 GitHub Stats
@@ -157,8 +149,6 @@ motto: "Build. Break. Learn. Repeat."
   <i>"Build. Break. Learn. Repeat."</i>
 </p>
 
----
-
 <!-- ===================== CONNECT ===================== -->
 ## 🤝 Connect With Me
 
@@ -175,8 +165,6 @@ motto: "Build. Break. Learn. Repeat."
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
-
----
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
