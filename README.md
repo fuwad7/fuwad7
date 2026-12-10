@@ -22,6 +22,8 @@
   <img src="https://img.shields.io/github/stars/fuwad7?label=Stars&style=for-the-badge&color=EAB308&logo=github" alt="Stars"/>
 </p>
 
+<br/>
+
 <!-- ===================== ABOUT ME ===================== -->
 <h3 align="center">🧑‍💻 About Me</h3>
 
