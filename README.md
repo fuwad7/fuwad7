@@ -58,8 +58,8 @@
 <!-- ===================== BEYOND THE CODE ===================== -->
 
 <h3 align="center">🎯 Beyond the Code</h3>
-<p align="center">
-<table width="100%">
+<div align="center">
+<table align="center" width="100%">
 <tr>
 <td width="33%" align="center" valign="top">
 
@@ -92,7 +92,7 @@
 </td>
 </tr>
 </table>
-</p>
+</div>
 <!-- ===================== GITHUB STATS ===================== -->
 
 <h3 align="center">📊 GitHub Stats</h3>
