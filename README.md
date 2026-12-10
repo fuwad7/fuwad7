@@ -23,38 +23,41 @@
 </p>
 
 <!-- ===================== ABOUT ME ===================== -->
-<h3>🧑‍💻 About Me</h3>
+<!-- ===================== ABOUT ME ===================== -->
+<h3 align="center">🧑‍💻 About Me</h3>
 
 <img
   align="right"
   width="340"
-  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2000&pause=800&color=CBD5E1&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=340&height=180&groups=2%2C2%2C2%2C2&lines=%24+whoami;Md.+Fuad+Hasan;%24+role;Software+Engineer;%24+focus;Scalable+Backend+Systems;%24+stack;Java+%7C+Spring+Boot+%7C+PostgreSQL"
+  src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2000&pause=800&color=CBD5E1&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=340&height=180&lines=%24+whoami;Md.+Fuad+Hasan;%24+role;Software+Engineer;%24+focus;Scalable+Backend+Systems;%24+stack;Java+%7C+Spring+Boot+%7C+PostgreSQL"
   alt="Animated developer terminal"
 />
 
-```yaml
-name: Md. Fuad Hasan
+<p>
+  Software Engineer passionate about building reliable, scalable, and maintainable applications, with a primary focus on backend development.
+</p>
 
-role: Software Engineer
+<p>
+  <strong>Currently Working With</strong><br/>
+  Java · Spring Boot · PostgreSQL · Angular
+</p>
 
-learning:
-  - Java & Spring Boot
-  - Angular & React
+<p>
+  <strong>Continuous Learning</strong><br/>
+  Exploring modern backend and frontend technologies while improving software engineering practices.
+</p>
 
-focus:
-  - Backend Development
-  - Clean APIs
-  - Scalable Systems
-```
-
-- 🔭 Currently building with **Java · Spring Boot · PostgreSQL · Angular**
-- 🌱 Improving my backend and frontend development skills.
-- 💼 **Portfolio** → [fuwad.pages.dev](https://fuwad.pages.dev)
-- 📄 **Resume** → Available upon request
-- 📫 **Reach me** → fuwad.dev@gmail.com
+<p>
+  <strong>Portfolio:</strong>
+  <a href="https://fuwad.pages.dev/">fuwad.pages.dev</a>
+  <br/>
+  <strong>Resume:</strong> Available upon request
+  <br/>
+  <strong>Email:</strong>
+  <a href="mailto:fuwad.dev@gmail.com">fuwad.dev@gmail.com</a>
+</p>
 
 <br clear="right"/>
-
 <!-- ===================== TECH STACK ===================== -->
 <h3 align="center">🛠️ Tech Stack</h3>
 
