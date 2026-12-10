@@ -36,17 +36,16 @@
 ```yaml
 name: Md. Fuad Hasan
 
-role: Full-Stack Developer
+role: Software Engineer
 
-currently_learning:
+learning:
   - Java & Spring Boot
-  - Angular + React
-  - PostgreSQL
+  - Angular & React
 
 focus:
+  - Backend Development
   - Clean APIs
-  - Scalable Backends
-  - Smooth UIs
+  - Scalable Systems
 
 motto: "Build. Break. Learn. Repeat."
 ```
