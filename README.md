@@ -71,8 +71,9 @@ motto: "Build. Break. Learn. Repeat."
 </p>
 
 <!-- ===================== BEYOND THE CODE ===================== -->
-<<p align="center">
+
 <h3 align="center">🎯 Beyond the Code</h3>
+<p align="center">
 <table width="100%">
 <tr>
 <td width="33%" align="center" valign="top">
