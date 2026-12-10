@@ -42,8 +42,9 @@
   <strong>📫Email:</strong>
   <a href="mailto:fuwad.dev@gmail.com">fuwad.dev@gmail.com</a>
 </p>
-<br/>
+
 <!-- ===================== TECH STACK ===================== -->
+<br/>
 <h3 align="center">🛠️ Tech Stack</h3>
 
 <p align="center">
