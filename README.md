@@ -14,7 +14,6 @@
     alt="Typing animation"
   />
 </p>
-<br/>
 
 <!-- ===================== BADGES ===================== -->
 <p align="center">
@@ -22,8 +21,6 @@
   <img src="https://img.shields.io/github/followers/fuwad7?label=Followers&style=for-the-badge&color=6366F1&logo=github" alt="Followers"/>
   <img src="https://img.shields.io/github/stars/fuwad7?label=Stars&style=for-the-badge&color=EAB308&logo=github" alt="Stars"/>
 </p>
-
-<br/>
 
 <!-- ===================== ABOUT ME ===================== -->
 <h3 align="center">🧑‍💻 About Me</h3>
@@ -56,7 +53,7 @@
     width="100%"
   />
 </p>
-
+<br/>
 <!-- ===================== BEYOND THE CODE ===================== -->
 
 <h3 align="center">🎯 Beyond the Code</h3>
