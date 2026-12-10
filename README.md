@@ -34,27 +34,24 @@
   />
 </p>
 
-<p align="center">
-  Software Engineer passionate about building reliable, scalable, and maintainable applications, with a primary focus on backend development.
-</p>
 
 <p align="center">
-  <strong>Currently Working With</strong><br/>
+  <strong>🔭Currently Working With</strong><br/>
   Java · Spring Boot · PostgreSQL · Angular
 </p>
 
 <p align="center">
-  <strong>Continuous Learning</strong><br/>
+  <strong>🌱Continuous Learning</strong><br/>
   Improving backend and frontend development skills.
 </p>
 
 <p align="center">
-  <strong>Portfolio:</strong>
+  <strong>💼Portfolio:</strong>
   <a href="https://fuwad.pages.dev/">fuwad.pages.dev</a>
   <br/>
-  <strong>Resume:</strong> Available upon request
+  <strong>📄Resume:</strong> Available upon request
   <br/>
-  <strong>Email:</strong>
+  <strong>📫Email:</strong>
   <a href="mailto:fuwad.dev@gmail.com">fuwad.dev@gmail.com</a>
 </p>
 <!-- ===================== TECH STACK ===================== -->
