@@ -14,6 +14,7 @@
     alt="Typing animation"
   />
 </p>
+<br/>
 
 <!-- ===================== BADGES ===================== -->
 <p align="center">
@@ -44,6 +45,7 @@
   <strong>📫Email:</strong>
   <a href="mailto:fuwad.dev@gmail.com">fuwad.dev@gmail.com</a>
 </p>
+<br/>
 <!-- ===================== TECH STACK ===================== -->
 <h3 align="center">🛠️ Tech Stack</h3>
 
