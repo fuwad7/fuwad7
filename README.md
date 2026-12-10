@@ -109,9 +109,9 @@ motto: "Build. Break. Learn. Repeat."
 </table>
 </p>
 <!-- ===================== GITHUB STATS ===================== -->
-<p align="center">
-<h3>📊 GitHub Stats</h3>
 
+<h3 align="center">📊 GitHub Stats</h3>
+<p align="center">
   <img
     src="https://streak-stats.demolab.com?user=fuwad7&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=FACC15&currStreakLabel=38BDF8"
     height="170"
