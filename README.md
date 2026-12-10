@@ -46,8 +46,6 @@ focus:
   - Backend Development
   - Clean APIs
   - Scalable Systems
-
-motto: "Build. Break. Learn. Repeat."
 ```
 
 - 🔭 Currently building with **Java · Spring Boot · PostgreSQL · Angular**
