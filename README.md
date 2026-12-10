@@ -94,7 +94,7 @@
 </table>
 </div>
 <!-- ===================== GITHUB STATS ===================== -->
-
+<br/>
 <h3 align="center">📊 GitHub Stats</h3>
 <p align="center">
   <img
