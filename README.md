@@ -22,26 +22,28 @@
   <img src="https://img.shields.io/github/stars/fuwad7?label=Stars&style=for-the-badge&color=EAB308&logo=github" alt="Stars"/>
 </p>
 
+
 <!-- ===================== ABOUT ME ===================== -->
 <h3 align="center">🧑‍💻 About Me</h3>
 
 <p align="center">
   <img
     width="540"
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2000&pause=800&color=CBD5E1&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=340&height=180&groups=2%2C2%2C2%2C2&lines=%24+whoami;Md.+Fuad+Hasan;%24+role;Software+Engineer;%24+focus;Scalable+Backend+Systems;%24+stack;Java+%7C+Spring+Boot+%7C+PostgreSQL"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2000&pause=800&color=CBD5E1&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=340&height=100&groups=2%2C2%2C2%2C2&lines=%24+whoami;Md.+Fuad+Hasan;%24+role;Software+Engineer;%24+focus;Scalable+Backend+Systems;%24+stack;Java+%7C+Spring+Boot+%7C+PostgreSQL"
     alt="Animated developer terminal"
   />
   <br/>
-  <strong>🔭Currently Working With</strong><br/>
+  <strong>🔭 Currently Working With</strong><br/>
   Java · Spring Boot · PostgreSQL · Angular<br/>
-  <strong>🌱Continuous Learning</strong><br/>
+  <strong>🌱 Continuous Learning</strong><br/>
   Improving backend and frontend development skills.<br/>
-  <strong>💼Portfolio:</strong>
+  <strong>💼 Portfolio:</strong>
   <a href="https://fuwad.pages.dev/">fuwad.pages.dev</a><br/>
-  <strong>📄Resume:</strong> Available upon request<br/>
-  <strong>📫Email:</strong>
+  <strong>📄 Resume:</strong> Available upon request<br/>
+  <strong>📫 Email:</strong>
   <a href="mailto:fuwad.dev@gmail.com">fuwad.dev@gmail.com</a>
 </p>
+
 
 <!-- ===================== TECH STACK ===================== -->
 <br/>
