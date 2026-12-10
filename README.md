@@ -116,6 +116,7 @@
 </p>
 
 <!-- ===================== DEV QUOTE ===================== -->
+<br/>
 <h3 align="center">💭 Dev Quote</h3>
 
 <p align="center">
@@ -123,6 +124,7 @@
 </p>
 
 <!-- ===================== CONNECT ===================== -->
+<br/>
 <h3 align="center">🤝 Connect With Me</h3>
 
 <p align="center">
