@@ -72,7 +72,7 @@ motto: "Build. Break. Learn. Repeat."
 
 <!-- ===================== BEYOND THE CODE ===================== -->
 <h3 align="center">🎯 Beyond the Code</h3>
-
+<p align="center">
 <table width="100%">
 <tr>
 <td width="33%" align="center" valign="top">
@@ -106,7 +106,7 @@ motto: "Build. Break. Learn. Repeat."
 </td>
 </tr>
 </table>
-
+</p>
 <!-- ===================== GITHUB STATS ===================== -->
 
 <h3>📊 GitHub Stats</h3>
