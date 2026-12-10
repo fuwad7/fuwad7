@@ -24,7 +24,7 @@
 </p>
 
 <!-- ===================== ABOUT ME ===================== -->
-<h3>🧑‍💻 About Me</h3>
+<h3 align="center">🧑‍💻 About Me</h3>
 
 <img
   align="right"
@@ -33,28 +33,6 @@
   alt="Animated developer terminal"
 />
 
-```yaml
-name: Md. Fuad Hasan
-
-role: Software Engineer
-
-learning:
-  - Java & Spring Boot
-  - Angular & React
-
-focus:
-  - Backend Development
-  - Clean APIs
-  - Scalable Systems
-```
-
-- 🔭 Currently building with **Java · Spring Boot · PostgreSQL · Angular**
-- 🌱 Improving my backend and frontend development skills.
-- 💼 **Portfolio** → [fuwad.pages.dev](https://fuwad.pages.dev)
-- 📄 **Resume** → Available upon request
-- 📫 **Reach me** → fuwad.dev@gmail.com
-
-<br clear="right"/>
 
 <!-- ===================== TECH STACK ===================== -->
 <h3 align="center">🛠️ Tech Stack</h3>
