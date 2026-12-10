@@ -116,14 +116,14 @@
 </p>
 
 <!-- ===================== DEV QUOTE ===================== -->
-<h3>💭 Dev Quote</h3>
+<h3 align="center">💭 Dev Quote</h3>
 
 <p align="center">
   <i>"Build. Break. Learn. Repeat."</i>
 </p>
 
 <!-- ===================== CONNECT ===================== -->
-<h3>🤝 Connect With Me</h3>
+<h3 align="center">🤝 Connect With Me</h3>
 
 <p align="center">
   <a href="mailto:fuwad.dev@gmail.com">
