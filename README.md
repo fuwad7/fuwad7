@@ -23,7 +23,7 @@
 </p>
 
 <!-- ===================== ABOUT ME ===================== -->
-<h3>🧑‍💻 About Me</h3>
+<h3 <p align="center">🧑‍💻 About Me</h3>
 
 <img
   align="right"
@@ -31,21 +31,6 @@
   src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2000&pause=800&color=CBD5E1&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=340&height=180&groups=2%2C2%2C2%2C2&lines=%24+whoami;Md.+Fuad+Hasan;%24+role;Software+Engineer;%24+focus;Scalable+Backend+Systems;%24+stack;Java+%7C+Spring+Boot+%7C+PostgreSQL"
   alt="Animated developer terminal"
 />
-
-```yaml
-name: Md. Fuad Hasan
-
-role: Software Engineer
-
-learning:
-  - Java & Spring Boot
-  - Angular & React
-
-focus:
-  - Backend Development
-  - Clean APIs
-  - Scalable Systems
-```
 
 - 🔭 Currently building with **Java · Spring Boot · PostgreSQL · Angular**
 - 🌱 Improving my backend and frontend development skills.
