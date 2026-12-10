@@ -116,7 +116,6 @@
 </p>
 
 <!-- ===================== DEV QUOTE ===================== -->
-<br/>
 <h3 align="center">💭 Dev Quote</h3>
 
 <p align="center">
