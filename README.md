@@ -28,6 +28,13 @@
 <h3 align="center">🧑‍💻 About Me</h3>
 
 <p align="center">
+  <!-- Add the converted GIF to your repository at: assets/man-robot-workspace.gif -->
+  <img
+    src="./assets/man-robot-workspace.gif"
+    width="480"
+    alt="Man and robot collaborating at computers"
+  />
+  <br/><br/>
   <img
     width="540"
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=14&duration=2000&pause=800&color=CBD5E1&background=0D1117&center=true&vCenter=true&multiline=true&repeat=true&width=340&height=75&groups=2%2C2%2C2%2C2&lines=%24+whoami;Md.+Fuad+Hasan;%24+role;Software+Engineer;%24+focus;Scalable+Backend+Systems;%24+stack;Java+%7C+Spring+Boot+%7C+PostgreSQL"
